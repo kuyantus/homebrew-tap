@@ -1,8 +1,8 @@
 class Tshc < Formula
   desc "Log in to multiple Teleport clusters using KeePass"
   homepage "https://github.com/kuyantus/tshc"
-  url "https://github.com/kuyantus/tshc/archive/refs/tags/v0.1.6.tar.gz"
-  sha256 "cceeb6d7781d8857b262b5066942c9ecc59676afe1074a8461aa71a708ce3e0b"
+  url "https://github.com/kuyantus/tshc/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "3579635e0fa201d4ff07ac3cca5ea69d6b54ffe17daeee861c319c3bc1e68bb8"
   license "MIT"
 
   depends_on "go" => :build
